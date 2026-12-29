@@ -1,0 +1,17 @@
+{
+ "name": "fus4_autoalign",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.8699,
+ "chance": 0.0002,
+ "first10_loss": 2.58849,
+ "last10_loss": 0.79356,
+ "gpu_h": 0.12,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 11:12",
+ "notes": "AutoAlign (Chen et al. 2022): bird's-eye-view cells attend to image tokens without the projection matrix, plus an instance contrast between both sensors during training; class AP [0.945, 0.81, 0.855]; with the image of another frame 0.4119; 10000 steps, batch 8; LiDAR only, same steps 0.8366 [0.933, 0.8, 0.776] (information, not part of the verdict); peak VRAM 2.3 GiB; seed 777"
+}
